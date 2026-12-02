@@ -28,3 +28,7 @@ PHP 8.1+ · SQLite (auto-created) · HTML/CSS/JS
 - Prepared statements, output escaping (`htmlspecialchars`), CSRF token, session ID regenerated on login
 - JavaScript gives instant feedback; PHP always re-validates
 
+## Demo
+https://github.com/user-attachments/assets/ddcbd046-eb51-4488-862d-cbf3b6bee35c
+
+
