@@ -28,6 +28,13 @@ PHP 8.1+ · SQLite (auto-created) · HTML/CSS/JS
 - Prepared statements, output escaping (`htmlspecialchars`), CSRF token, session ID regenerated on login
 - JavaScript gives instant feedback; PHP always re-validates
 
+## Design
+- Login Page
+<img width="1440" height="900" alt="Login Page" src="https://github.com/user-attachments/assets/fae01e45-0e46-43ad-9771-65c70c0aeb1d" />
+
+- Registration Page
+<img width="1440" height="924" alt="Registration Page" src="https://github.com/user-attachments/assets/6d09bfe4-e0a5-402b-8500-655c3165513f" />
+
 ## Demo
 https://github.com/user-attachments/assets/ddcbd046-eb51-4488-862d-cbf3b6bee35c
 
