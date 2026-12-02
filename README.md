@@ -1,0 +1,26 @@
+# Cafe ni Rod: Login & Registration System
+
+Cafe ni Rod is a coffee-shop themed Login and Registration System made for my laboratory examination in CS15 - Programming Languages. The interface was designed in Figma and implemented using PHP, HTML, CSS and JavaScript. Users can create an account, log in, and reach a protected dashboard. The forms check for required fields, valid email format, password strength, and matching passwords, and show clear error and success messages. Passwords are hashed before they are stored.
+
+PHP 8.1+ · SQLite (auto-created) · HTML/CSS/JS
+
+## Run it
+1. Copy the `cafe-ni-rod` folder into `htdocs` (XAMPP) or run `php -S localhost:8000` inside it.
+2. Open `http://localhost/cafe-ni-rod/` (or `http://localhost:8000`).
+3. Make sure `pdo_sqlite` is enabled in php.ini (it is by default in XAMPP).
+
+## Pages
+| File | Purpose |
+|---|---|
+| index.php | Login |
+| register.php | Registration |
+| dashboard.php | Protected page shown after login |
+| logout.php | Ends the session |
+
+## Validation
+- Required fields, email format (`filter_var`), password rules (8+ chars, upper + lower + number), password confirmation
+- Duplicate email check
+- Passwords hashed with `password_hash`, checked with `password_verify`
+- Prepared statements, output escaping (`htmlspecialchars`), CSRF token, session ID regenerated on login
+- JavaScript gives instant feedback; PHP always re-validates
+
