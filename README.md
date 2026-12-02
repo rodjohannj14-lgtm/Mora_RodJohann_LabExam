@@ -4,6 +4,8 @@ Cafe ni Rod is a coffee-shop themed Login and Registration System made for my la
 
 **Figma design:** https://www.figma.com/design/E4O8OWurEAcM38qk0UTVKN/Lab-Exam-Design?node-id=0-1&t=CYfZ0fiFfZnA8pKc-1
 
+
+
 PHP 8.1+ · SQLite (auto-created) · HTML/CSS/JS
 
 ## Run it
