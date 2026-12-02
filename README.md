@@ -2,6 +2,8 @@
 
 Cafe ni Rod is a coffee-shop themed Login and Registration System made for my laboratory examination in CS15 - Programming Languages. The interface was designed in Figma and implemented using PHP, HTML, CSS and JavaScript. Users can create an account, log in, and reach a protected dashboard. The forms check for required fields, valid email format, password strength, and matching passwords, and show clear error and success messages. Passwords are hashed before they are stored.
 
+**Figma design:** https://www.figma.com/design/E4O8OWurEAcM38qk0UTVKN/Lab-Exam-Design?node-id=0-1&t=CYfZ0fiFfZnA8pKc-1
+
 PHP 8.1+ · SQLite (auto-created) · HTML/CSS/JS
 
 ## Run it
